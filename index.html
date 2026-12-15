@@ -678,7 +678,7 @@
     <p class="hero-brand rise">Nova <span>Heritage</span> Group</p>
     <h1 class="rise-delay">The one-stop shop for small businesses: accounting, marketing, AI and growth.</h1>
     <p class="lede rise-delay-2">Start with your books: I keep them, run payroll and prepare your returns, from $149 a month. Then I help you grow from the same numbers: Google ads, reviews, social posts and email that bring in customers, and AI that answers your phone and your website when you can't. Built for home service businesses and open to any small business, in Kansas City or anywhere in the U.S.</p>
-    <a class="season rise-delay-2" href="#offer" style="text-decoration:none;">Year-end offer: start a monthly plan by December 15 →</a>
+    <a class="season rise-delay-2" href="#offer" style="text-decoration:none;">Free 1099 filing when you start a monthly plan by January 15 →</a>
     <div class="cta-row rise-delay-2">
       <a class="cta" href="https://calendly.com/greg-novaheritagegroupllc/fit-call" target="_blank" rel="noopener">Book a free 15-minute call</a>
       <a class="cta ghost" href="tel:+19132133503">Call (913) 213-3503</a>
@@ -973,13 +973,13 @@
 
     <div class="offer" id="offer">
       <div>
-        <div class="when">Year-end offer · Start by December 15</div>
+        <div class="when">Tax-season offer · Start by January 15, 2027</div>
         <h3>Get current before tax season.</h3>
         <p>I'm taking 5 new monthly clients before tax season.</p>
       </div>
       <ul>
-        <li>Catch-up and cleanup at half price when you start a plan</li>
-        <li>A quarterly tax check-in through 2027</li>
+        <li>Free 1099 filing: I file all of your 2026 1099s at no charge when you start a monthly plan</li>
+        <li>One fixed quote for any catch-up work before I start</li>
       </ul>
     </div>
 
@@ -1048,7 +1048,7 @@
       <li><strong>Payroll setup and state registrations</strong><span>$300</span></li>
       <li><strong>QuickBooks setup and training</strong><span>$450</span></li>
       <li><strong>S-corp election and payroll setup</strong><span>$750, or $500 with a monthly plan</span></li>
-      <li><strong>Catch-up / cleanup</strong><span>0.75 times your plan's monthly fee for each month behind, so about $112 a month behind on Autopilot Books, $188 on Launch and $375 on Essentials; half that when you start a plan by December 15</span></li>
+      <li><strong>Catch-up / cleanup</strong><span>0.75 times your plan's monthly fee for each month behind, so about $112 a month behind on Autopilot Books, $188 on Launch and $375 on Essentials, with one fixed quote before I start</span></li>
     </ul>
     <p class="note">Fixed fees by engagement letter. Net 15. Projects: 50% deposit, 50% on delivery. Now booking for the 2027 tax season.</p>
   </div>
@@ -1312,7 +1312,7 @@
       else if (emp === "0" && A.stax === "no" && (A.need === "books" || A.need === "unsure") && (A.now === "me" || A.now === "inhouse")) r = { plan: "Autopilot Books", price: "$149/mo", href: "/autopilot-books/", cta: "See Autopilot Books", why: ["Bank and card feeds categorized automatically, reviewed every month", "Profit and loss report and dashboard by the 5th", "Email support, up to 75 transactions a month. Need calls or 1099s? Launch is $250/mo"], fine: "This is a starting point, not a quote. Autopilot Books has no setup fee." };
       else r = { plan: "Launch", price: A.stax === "yes" ? "$250/mo + $75/mo for sales tax filing" : "$250/mo", why: ["Monthly books and reconciliations", "A simple monthly profit and loss report", "1099s for up to 5 contractors"], fine: "This is a starting point, not a quote. The fit call confirms the plan and the price. Launch has no setup fee." };
       if (r.plan === "Launch" && emp === "0") r.why.push("Taxed as an S-corp with just you on payroll? My S-Corp Owner plan is $399/mo with your owner payroll and S-corp returns");
-      if (A.need === "behind") r.why.push("Plus a fixed catch-up quote, half price when you start a plan by December 15");
+      if (A.need === "behind") r.why.push("Plus a fixed catch-up quote, and free 1099 filing when you start a plan by January 15");
       r.why.push("Want help growing too? My $499 Growth Audit checks your books, website and ads and sets up three AI quick wins");
       if (A.now === "cpa_year") r.why.push("Keep your CPA for the return. Your CPA gets clean, reconciled books at year end");
       return r;
