@@ -76,6 +76,7 @@
             {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "AI sales rep: a managed AI employee that follows up every open quote and lead, $1,500 one-time setup"}, "priceSpecification": {"@type": "UnitPriceSpecification", "price": 499, "priceCurrency": "USD", "unitText": "MONTH"}},
             {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "AI office manager: a managed AI employee for invoice reminders, receipts and bills, $750 one-time setup"}, "priceSpecification": {"@type": "UnitPriceSpecification", "price": 499, "priceCurrency": "USD", "unitText": "MONTH"}},
             {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "AI team: AI sales rep, AI office manager and AI front desk, managed, $2,500 one-time setup"}, "priceSpecification": {"@type": "UnitPriceSpecification", "price": 1299, "priceCurrency": "USD", "unitText": "MONTH"}},
+            {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "30-day pilot of one managed AI employee (AI sales rep or AI office manager), setup included, credited toward setup if kept"}, "priceSpecification": {"@type": "PriceSpecification", "price": 500, "priceCurrency": "USD"}},
             {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Owner dashboard: live dashboard and monthly cash review, an add-on to any books plan or on its own"}, "priceSpecification": {"@type": "UnitPriceSpecification", "price": 150, "priceCurrency": "USD", "unitText": "MONTH"}},
             {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Google Business Profile and review management"}, "priceSpecification": {"@type": "UnitPriceSpecification", "price": 250, "priceCurrency": "USD", "unitText": "MONTH"}},
             {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Email marketing management"}, "priceSpecification": {"@type": "UnitPriceSpecification", "price": 300, "priceCurrency": "USD", "unitText": "MONTH"}},
@@ -453,6 +454,17 @@
     .save-card { background:var(--white); }
     .save-card .hire { font-size:0.85rem; margin-top:8px; }
     .save-card .diff { font-family:"Instrument Serif", Georgia, serif; font-size:1.25rem; color:var(--teal-deep); margin:2px 0 10px; }
+    .calc { display:grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap:16px; max-width: 900px; }
+    @media (max-width: 760px) { .calc { grid-template-columns: 1fr; } }
+    .calc label { display:flex; flex-direction:column; gap:6px; font-size:0.92rem; font-weight:600; color:var(--ink); }
+    .calc input { font: inherit; font-weight:400; font-size:1.05rem; padding:10px 12px; border:1px solid var(--line); border-radius:6px; background:var(--white); color:var(--ink); }
+    .calc input:focus-visible { outline:2px solid var(--teal); outline-offset:1px; }
+    .calc-out { margin:22px 0 10px; max-width: 900px; border:1px solid var(--line); border-left:4px solid var(--teal); background:var(--white); padding:18px 20px; border-radius:4px; }
+    .calc-out .big { font-family:"Instrument Serif", Georgia, serif; font-size:2rem; color:var(--ink); line-height:1.1; }
+    .calc-out p { color:var(--slate); margin-top:6px; }
+    .pilot { border:1px solid var(--teal); background:var(--teal-glow); padding:18px 20px; border-radius:4px; margin: 0 0 16px; }
+    .pilot h3 { font-size:1rem; margin-bottom:4px; }
+    .pilot p { font-size:0.9rem; color:var(--ink-soft); }
     .save-cta { display:flex; flex-wrap:wrap; gap:12px; align-items:center; margin-top:18px; }
     .trades { display:grid; grid-template-columns: repeat(2, 1fr); gap: 14px 32px; margin-top: 8px; }
     @media (max-width: 700px) { .trades { grid-template-columns: 1fr; } }
@@ -749,14 +761,39 @@
       <li><strong>It goes live and I run it every month</strong><span>It starts on the date I give you in writing. You get a short log every Monday, and your books show what it collected or won.</span></li>
     </ol>
     <p class="note">Each AI employee has a one-time setup (from $750) and starts on a date I give you in writing; the monthly fee starts the day it goes live. Hiring estimates use Kansas City average wages from the U.S. Bureau of Labor Statistics (May 2025: office and administrative support $24.06 an hour, sales $26.15 an hour), plus about 30% for benefits and payroll taxes (BLS, June 2026), at 20 hours a week for part time. Your costs and results will differ, and an AI employee does the repeat work, not every part of a person's job.</p>
+    <div class="pilot">
+      <h3>Not ready for the full setup? Try one for 30 days for $500.</h3>
+      <p>Pick the AI sales rep or the AI office manager. The $500 covers 30 days, setup included. If you keep it, the $500 counts toward your setup and the monthly fee starts on day 31. If you don't, you owe nothing more. I take two pilots a month.</p>
+    </div>
     <div class="save-cta">
       <a class="cta" href="https://calendly.com/greg-novaheritagegroupllc/fit-call" target="_blank" rel="noopener">Book a free 15-minute call</a>
+      <a href="#missed-call-calculator">What are missed calls costing you? →</a>
       <a href="#autopilot">See every AI price and limit →</a>
       <a href="#free-check">Or start with a free Front Office Check →</a>
     </div>
   </div>
 </section>
 
+
+<section id="missed-call-calculator" class="alt" aria-labelledby="calcH">
+  <div class="wrap">
+    <h2 id="calcH">What are missed calls costing you?</h2>
+    <p class="sub">Three numbers, no email, and nothing you type leaves this page. Swap the examples for your own.</p>
+    <form class="calc" id="calcForm" onsubmit="return false;">
+      <label for="cMissed">Calls you miss in a week<input type="number" id="cMissed" min="0" max="500" step="1" value="5" inputmode="numeric"></label>
+      <label for="cBook">Share of those callers who'd book (%)<input type="number" id="cBook" min="0" max="100" step="1" value="30" inputmode="numeric"></label>
+      <label for="cJob">Average job ($)<input type="number" id="cJob" min="0" max="100000" step="10" value="350" inputmode="numeric"></label>
+    </form>
+    <div class="calc-out" id="calcOut" aria-live="polite">
+      <noscript><p>Turn on JavaScript to see your estimate, or <a href="https://calendly.com/greg-novaheritagegroupllc/fit-call">book a free 15-minute call</a> and I'll run it with you.</p></noscript>
+    </div>
+    <p class="note">How it's figured: missed calls a week × 4.33 weeks × the share who'd have booked × your average job. Some callers leave a message or call back, so treat this as the most you could be losing, not a promise of what you'd win back.</p>
+    <div class="save-cta">
+      <a class="cta" href="https://calendly.com/greg-novaheritagegroupllc/fit-call" target="_blank" rel="noopener">Book a free 15-minute call</a>
+      <a href="#free-check">Get a free Front Office Check →</a>
+    </div>
+  </div>
+</section>
 
 <section id="services">
   <div class="wrap">
@@ -1069,6 +1106,10 @@
       <div class="tax-card"><h3>AI team</h3><div class="price">$1,299 <span>/mo</span></div><p class="setup">+ $2,500 one-time setup (separately $1,497 a month and $3,049 to set up)</p><p class="save">About $4,660 a month less than one full-time office hire (estimate)</p><p>The sales rep and the office manager, plus an AI front desk that texts back missed calls, answers your website chat and phone, and books estimates. One inbox and one weekly report. The front desk only comes as part of a team or Growth Partner.</p></div>
       <div class="tax-card"><h3>Custom AI employee</h3><div class="price">from $2,500</div><p class="setup">to build, then from $750/mo</p><p>An AI employee for a job only your business has, scoped on a 45-minute call and quoted at a fixed price before I build. Up to 1,000 actions a month.</p></div>
     </div>
+    <div class="pilot">
+      <h3>30-day pilot: $500</h3>
+      <p>One AI sales rep or AI office manager for 30 days, setup included, up to 500 actions. Keep it and the $500 counts toward your setup, with the monthly fee from day 31. Stop and you owe nothing more. Two pilots a month; each starts on a date I give you in writing.</p>
+    </div>
     <p class="note">Texting, calling and AI costs are included in each monthly fee, up to a monthly limit. I tell you when you pass 80% of a limit. The first month over is on me. From the second month over in a row, extra use is billed on your next invoice at the rates in your agreement. I don't promise a number of leads, jobs or dollars; I show you every month what your AI employee did.</p>
 
     <p class="price-group">Tax preparation only</p>
@@ -1124,6 +1165,22 @@
 
   </div>
 </section>
+
+<!-- CASE STUDY TEMPLATE: stays inside <template> and never shows until a client's real before-and-after numbers exist and the client has said yes in writing to being shown. Then copy it out above #free-check, fill every {field}, and name the business only with that written yes. -->
+<template id="case-study-template">
+<section id="results" aria-labelledby="resultsH">
+  <div class="wrap">
+    <h2 id="resultsH">What one AI employee did for a {trade} business</h2>
+    <p class="sub">{Business or "A {trade} business in {city}"}: {one sentence on the problem they had}.</p>
+    <div class="tax-grid">
+      <div class="tax-card save-card"><h3>Before</h3><p>{metric before, e.g. share of quotes followed up}</p><p>{second metric before}</p></div>
+      <div class="tax-card save-card"><h3>What I set up</h3><p>{AI employee and start date}</p><p>{what it does, in one line}</p></div>
+      <div class="tax-card save-card"><h3>After {N} days</h3><p>{metric after}</p><p>{second metric after, from their books}</p></div>
+    </div>
+    <p class="note">Numbers from the client's own books and message logs for {dates}. Results depend on the business; this is one client's experience, not a promise.</p>
+  </div>
+</section>
+</template>
 
 <section id="free-check" class="alt">
   <div class="wrap">
@@ -1395,5 +1452,28 @@
   window.addEventListener("scroll", onScroll, { passive: true });
 </script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "556317a571d24c27a049e573a9017c99"}'></script><!-- End Cloudflare Web Analytics -->
+<script>
+(function () {
+  var f = document.getElementById("calcForm"); if (!f) return;
+  var out = document.getElementById("calcOut");
+  function num(id, max) { var v = parseFloat(document.getElementById(id).value); if (!isFinite(v) || v < 0) v = 0; return Math.min(v, max); }
+  function money(n) { return "$" + Math.round(n).toLocaleString("en-US"); }
+  function run() {
+    var missed = num("cMissed", 500), book = num("cBook", 100) / 100, job = num("cJob", 100000);
+    var jobs = missed * 4.33 * book, lost = jobs * job;
+    out.textContent = "";
+    var big = document.createElement("div"); big.className = "big";
+    big.textContent = "About " + money(lost) + " a month";
+    var p1 = document.createElement("p");
+    p1.textContent = "That's roughly " + (Math.round(jobs * 10) / 10) + " jobs a month that may go to the next company on Google.";
+    var p2 = document.createElement("p");
+    if (lost <= 0) { p2.textContent = "Change the numbers above to see your estimate."; }
+    else if (lost < 1500) { p2.textContent = "Missed-call text-back is $199 a month: every missed call gets a text in seconds. Winning back one job a month would cover it" + (job >= 199 ? "." : " or come close."); }
+    else { p2.textContent = "The AI team is $1,299 a month: an AI front desk that texts back and answers your phone and website chat, plus a sales rep that follows up every quote. Missed-call text-back alone is $199."; }
+    out.appendChild(big); out.appendChild(p1); out.appendChild(p2);
+  }
+  f.addEventListener("input", run); run();
+})();
+</script>
 </body>
 </html>
