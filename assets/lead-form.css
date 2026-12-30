@@ -1,34 +1,34 @@
 /* The "tell me what you need" form: homepage (#ask) and /start/ */
-.lead { background: var(--white); color: var(--ink); border-radius: 14px; padding: 24px; max-width: 640px; text-align: left; box-shadow: 0 14px 40px rgba(11,31,51,0.16); }
-.lead [hidden] { display: none !important; }
-.lead fieldset { border: 0; margin: 0 0 18px; padding: 0; min-width: 0; }
-.lead legend, .lead .lbl { display: block; font-weight: 600; margin-bottom: 8px; padding: 0; font-size: 1rem; }
-.lead .opt { font-weight: 400; color: var(--slate); }
-.lead .chips { display: flex; flex-wrap: wrap; gap: 8px; margin: 0; }
-.lead .chips label { position: relative; cursor: pointer; }
-.lead .chips input { position: absolute; opacity: 0; inset: 0; width: 100%; height: 100%; margin: 0; cursor: pointer; }
-.lead .chips span { display: flex; align-items: center; min-height: 44px; padding: 8px 15px; border: 1.5px solid var(--line); border-radius: 999px; background: var(--white); color: var(--ink); font-size: 0.95rem; font-weight: 500; line-height: 1.25; }
-.lead .chips input:checked + span { background: var(--teal); border-color: var(--teal); color: #fff; }
-.lead .chips input:focus-visible + span { outline: 3px solid var(--teal); outline-offset: 2px; }
-.lead .two { display: grid; grid-template-columns: 1fr 1fr; gap: 0 14px; }
-.lead .f { margin-bottom: 16px; min-width: 0; }
-.lead .f input, .lead .f textarea { width: 100%; font: inherit; font-size: 16px; padding: 11px 13px; min-height: 46px; border: 1.5px solid var(--line); border-radius: 9px; background: var(--white); color: var(--ink); }
-.lead .f textarea { min-height: 92px; resize: vertical; }
-.lead .f input:focus-visible, .lead .f textarea:focus-visible { outline: 3px solid var(--teal-glow); border-color: var(--teal); }
-.lead button { width: 100%; font: inherit; font-weight: 600; font-size: 1.05rem; min-height: 52px; border: 0; border-radius: 9px; background: var(--teal); color: #fff; cursor: pointer; }
-.lead button:hover { background: var(--teal-deep); }
-.lead button:focus-visible { outline: 3px solid var(--ink); outline-offset: 2px; }
-.lead button[disabled] { opacity: .65; cursor: progress; }
-.lead .err { background: #fdecea; color: #8a1c12; border-radius: 9px; padding: 11px 14px; margin: 0 0 14px; font-weight: 500; }
-.lead .fine { color: var(--slate); font-size: 0.86rem; margin: 12px 0 0; }
-.lead .fine a { color: var(--teal); }
-.lead .hp { position: absolute; left: -9999px; }
-.lead .done h3 { font-family: "Instrument Serif", Georgia, serif; font-weight: 400; font-size: 1.9rem; line-height: 1.1; margin: 0 0 10px; }
-.lead .done p { color: var(--ink-soft); margin: 0 0 12px; }
-.lead .done .costs { border-top: 1px solid var(--line); margin: 16px 0; padding-top: 14px; }
-.lead .done .costs strong { display: block; color: var(--ink); }
-.lead .done .cta, .lead .done .btn { display: inline-block; background: transparent; color: var(--teal); border: 1.5px solid var(--teal); padding: 11px 18px; border-radius: 9px; font-weight: 600; text-decoration: none; }
-.contact .lead { margin: 22px 0 26px; }
+.leadform { background: var(--white); color: var(--ink); border-radius: 14px; padding: 24px; max-width: 640px; text-align: left; box-shadow: 0 14px 40px rgba(11,31,51,0.16); }
+.leadform [hidden] { display: none !important; }
+.leadform fieldset { border: 0; margin: 0 0 18px; padding: 0; min-width: 0; }
+.leadform legend, .leadform .lbl { display: block; font-weight: 600; margin-bottom: 8px; padding: 0; font-size: 1rem; }
+.leadform .opt { font-weight: 400; color: var(--slate); }
+.leadform .chips { display: flex; flex-wrap: wrap; gap: 8px; margin: 0; }
+.leadform .chips label { position: relative; cursor: pointer; }
+.leadform .chips input { position: absolute; opacity: 0; inset: 0; width: 100%; height: 100%; margin: 0; cursor: pointer; }
+.leadform .chips span { display: flex; align-items: center; min-height: 44px; padding: 8px 15px; border: 1.5px solid var(--line); border-radius: 999px; background: var(--white); color: var(--ink); font-size: 0.95rem; font-weight: 500; line-height: 1.25; }
+.leadform .chips input:checked + span { background: var(--teal); border-color: var(--teal); color: #fff; }
+.leadform .chips input:focus-visible + span { outline: 3px solid var(--teal); outline-offset: 2px; }
+.leadform .two { display: grid; grid-template-columns: 1fr 1fr; gap: 0 14px; }
+.leadform .f { margin-bottom: 16px; min-width: 0; }
+.leadform .f input, .leadform .f textarea { width: 100%; font: inherit; font-size: 16px; padding: 11px 13px; min-height: 46px; border: 1.5px solid var(--line); border-radius: 9px; background: var(--white); color: var(--ink); }
+.leadform .f textarea { min-height: 92px; resize: vertical; }
+.leadform .f input:focus-visible, .leadform .f textarea:focus-visible { outline: 3px solid var(--teal-glow); border-color: var(--teal); }
+.leadform button { width: 100%; font: inherit; font-weight: 600; font-size: 1.05rem; min-height: 52px; border: 0; border-radius: 9px; background: var(--teal); color: #fff; cursor: pointer; }
+.leadform button:hover { background: var(--teal-deep); }
+.leadform button:focus-visible { outline: 3px solid var(--ink); outline-offset: 2px; }
+.leadform button[disabled] { opacity: .65; cursor: progress; }
+.leadform .err { background: #fdecea; color: #8a1c12; border-radius: 9px; padding: 11px 14px; margin: 0 0 14px; font-weight: 500; }
+.leadform .fine { color: var(--slate); font-size: 0.86rem; margin: 12px 0 0; }
+.leadform .fine a { color: var(--teal); }
+.leadform .hp { position: absolute; left: -9999px; }
+.leadform .done h3 { font-family: "Instrument Serif", Georgia, serif; font-weight: 400; font-size: 1.9rem; line-height: 1.1; margin: 0 0 10px; }
+.leadform .done p { color: var(--ink-soft); margin: 0 0 12px; }
+.leadform .done .costs { border-top: 1px solid var(--line); margin: 16px 0; padding-top: 14px; }
+.leadform .done .costs strong { display: block; color: var(--ink); }
+.leadform .done .cta, .leadform .done .btn { display: inline-block; background: transparent; color: var(--teal); border: 1.5px solid var(--teal); padding: 11px 18px; border-radius: 9px; font-weight: 600; text-decoration: none; }
+.contact .leadform { margin: 22px 0 26px; }
 .contact .talk { color: rgba(255,255,255,0.75); margin-bottom: 14px; }
 .contact .talk a { color: #9fddd9; font-weight: 600; }
-@media (max-width: 560px) { .lead { padding: 20px 16px; } .lead .two { grid-template-columns: 1fr; } }
+@media (max-width: 560px) { .leadform { padding: 20px 16px; } .leadform .two { grid-template-columns: 1fr; } }

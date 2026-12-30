@@ -12,7 +12,7 @@
 
   function el(tag, text, cls) { var n = document.createElement(tag); if (text) n.textContent = text; if (cls) n.className = cls; return n; }
 
-  document.querySelectorAll('form.lead').forEach(function (form) {
+  document.querySelectorAll('form.leadform').forEach(function (form) {
     var opened = Date.now(), err = form.querySelector('.err'), btn = form.querySelector('button'), phone = form.querySelector('.phone');
     form.elements.source.value = from.source || form.elements.source.value;
     form.elements.campaign.value = from.campaign || '';
