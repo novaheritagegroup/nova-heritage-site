@@ -1252,7 +1252,7 @@
           <li>What would need to change in your books and payroll</li>
           <li>If it makes sense, my S-Corp Owner plan handles the payroll and returns for $399 a month</li>
         </ul>
-        <a class="cta" href="/start/?topic=tax&amp;check=scorp">Request a Savings Check</a>
+        <a class="cta" href="https://calendly.com/greg-novaheritagegroupllc/fit-call" target="_blank" rel="noopener">Request a Savings Check</a>
       </div>
     </div>
     <p class="note" style="margin-top:22px;">Want the deeper look? My <a href="#projects">Growth Audit</a> is $499: I check your books, review your website, Google profile and ads, and set up three AI quick wins, then hand you a 90-day plan. The $499 comes off any plan or setup you start within 30 days.</p>
@@ -1336,13 +1336,13 @@
         <legend>What do you need help with?</legend>
         <div class="chips">
           <label><input type="checkbox" name="topic_books"><span>Books that are behind or messy</span></label>
-          <label><input type="checkbox" name="topic_tax"><span>Taxes or an IRS letter</span></label>
           <label><input type="checkbox" name="topic_ten99"><span>1099s for contractors</span></label>
           <label><input type="checkbox" name="topic_payroll"><span>Payroll</span></label>
           <label><input type="checkbox" name="topic_calls"><span>Missed calls and quote follow-ups</span></label>
           <label><input type="checkbox" name="topic_customers"><span>Getting more customers</span></label>
           <label><input type="checkbox" name="topic_office"><span>All of it, front office and books</span></label>
-          <label><input type="checkbox" name="topic_other"><span>Something else</span></label>
+          <label><input type="checkbox" name="topic_other"><span>Something else (I'll ask)</span></label>
+          <details class="tax" id="lf-tax"><summary>Taxes or an IRS letter</summary><p>Personal returns start at $199 ($349 with a side business) and business returns at $850. Answering an IRS letter is $150. I take tax questions by phone, not on this form: call <a href="tel:+19132133503">(913) 213-3503</a> or <a href="https://calendly.com/greg-novaheritagegroupllc/fit-call" target="_blank" rel="noopener">pick a time</a>.</p></details>
         </div>
       </fieldset>
       <div class="two">
@@ -1350,7 +1350,10 @@
         <div class="f"><label class="lbl" for="lf-email">Email</label><input id="lf-email" name="email" type="email" autocomplete="email" maxlength="200" required></div>
       </div>
       <div class="f"><label class="lbl" for="lf-biz">Business name <span class="opt">(optional)</span></label><input id="lf-biz" name="business" autocomplete="organization" maxlength="100"></div>
-      <div class="f"><label class="lbl" for="lf-detail">What's going on? <span class="opt">(optional)</span></label><textarea id="lf-detail" name="detail" maxlength="1500" placeholder="Four months behind in QuickBooks, two people on payroll, taxes not filed yet."></textarea></div>
+      <div class="two">
+        <div class="f"><label class="lbl" for="lf-size">People on payroll <span class="opt">(optional)</span></label><select id="lf-size" name="size"><option value="">Pick one</option><option value="solo">Just me</option><option value="1-5">1 to 5</option><option value="6-15">6 to 15</option><option value="16+">More than 15</option></select></div>
+        <div class="f"><label class="lbl" for="lf-when">When do you need it? <span class="opt">(optional)</span></label><select id="lf-when" name="when"><option value="">Pick one</option><option value="now">This week</option><option value="month">This month</option><option value="later">Just comparing</option></select></div>
+      </div>
       <fieldset>
         <legend>How should I answer?</legend>
         <div class="chips">
@@ -1360,10 +1363,10 @@
       </fieldset>
       <div class="f phone"><label class="lbl" for="lf-phone">Phone <span class="opt">(for the call)</span></label><input id="lf-phone" name="phone" type="tel" autocomplete="tel" maxlength="30"></div>
       <input class="hp" name="hp_note" tabindex="-1" autocomplete="off" aria-hidden="true">
-      <input type="hidden" name="source" value=""><input type="hidden" name="campaign"><input type="hidden" name="page">
+      <input type="hidden" name="source" value=""><input type="hidden" name="campaign"><input type="hidden" name="page"><input type="hidden" name="check">
       <p class="err" role="alert" hidden></p>
       <button data-label="Get my answer">Get my answer</button>
-      <p class="fine">I read every one myself. No mailing list and no texts. Please leave out Social Security numbers, bank details and tax papers. <a href="/privacy/">Privacy</a></p>
+      <p class="fine">I read every one myself. No mailing list and no texts. <a href="/privacy/">Privacy</a></p>
     </form>
     <p class="talk">Rather talk now? <a href="https://calendly.com/greg-novaheritagegroupllc/fit-call" target="_blank" rel="noopener">Book a free 15-minute call</a> or call <a href="tel:+19132133503">(913) 213-3503</a>.</p>
     <a class="mail" href="mailto:greg@novaheritagegroupllc.com">greg@novaheritagegroupllc.com</a>

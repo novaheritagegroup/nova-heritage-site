@@ -19,8 +19,8 @@
     form.elements.page.value = location.pathname;
     form.noValidate = true;
     (q.get('topic') || '').split(',').forEach(function (t) { var c = /^[a-z0-9]+$/.test(t) && form.elements['topic_' + t]; if (c) c.checked = true; });
-    var want = { 'front-office': 'I\'d like the free Front Office Check.', books: 'I\'d like the free Books Health Check.', scorp: 'I\'d like the free S-Corp Savings Check.' }[q.get('check')];
-    if (want && !form.elements.detail.value) form.elements.detail.value = want;
+    if (/^(front-office|books)$/.test(q.get('check') || '')) form.elements.check.value = q.get('check');
+    if (/\btax\b/.test(q.get('topic') || '')) form.querySelector('.tax').open = true;
 
     function call() { return form.querySelector('[name=contact][value=call]').checked; }
     function showPhone() { phone.hidden = !call(); }
