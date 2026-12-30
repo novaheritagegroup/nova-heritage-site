@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Homepage draft</title>
+<meta name="claude:search" content="Draft of a shorter homepage for a one-person bookkeeping, tax and front office firm: one job followed from missed call to tax return, three ways to start with prices, a sample Monday note, and a contact form. Draft for the owner to look over.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Instrument+Serif&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#0b1f33;--ink-soft:#1a3348;--slate:#526373;--mist:#e8eef3;--paper:#f4f7fa;--white:#fff;--teal:#0d7377;--teal-deep:#095c5f;--teal-glow:rgba(13,115,119,.14);--line:#d4dde6;color-scheme:light}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:"DM Sans",system-ui,sans-serif;color:var(--ink);background:var(--paper);font-size:17px;line-height:1.55}
+a{color:var(--teal)}
+.wrap{width:min(1080px,calc(100% - 36px));margin:0 auto}
+h1,h2,.big{font-family:"Instrument Serif",Georgia,serif;font-weight:400;line-height:1.06;text-wrap:balance}
+h1{font-size:clamp(2.5rem,7vw,4.6rem);max-width:13ch}
+h2{font-size:clamp(1.9rem,4.4vw,2.8rem);margin-bottom:12px}
+.draft{background:#fff4d6;color:#5b4300;font-size:.9rem;padding:9px 0;text-align:center}
+header .wrap{display:flex;justify-content:space-between;align-items:center;gap:14px;padding:14px 0}
+.name{font-weight:700;letter-spacing:.02em;font-size:.95rem;color:var(--ink);text-decoration:none}.name em{font-style:normal;color:var(--teal)}
+nav{display:flex;gap:20px;align-items:center}nav a{color:var(--slate);text-decoration:none;font-size:.94rem;font-weight:500;white-space:nowrap}
+.btn{display:inline-flex;align-items:center;min-height:50px;background:var(--teal);color:#fff!important;text-decoration:none;font-weight:600;padding:0 22px;border-radius:9px}
+.btn:hover{background:var(--teal-deep)}nav .btn{min-height:42px;padding:0 16px;font-size:.92rem}
+.btn.line{background:transparent;color:var(--ink)!important;box-shadow:inset 0 0 0 1.5px var(--line)}
+:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+.hero{padding:44px 0 56px}
+.hero .say{font-size:clamp(1.08rem,2.2vw,1.28rem);color:var(--ink-soft);max-width:35em;margin:18px 0 24px}
+.acts{display:flex;flex-wrap:wrap;gap:10px}
+/* one job, both offices */
+.job{display:grid;grid-template-columns:repeat(7,1fr);margin-top:44px;border-radius:16px;overflow:hidden;box-shadow:0 18px 50px rgba(11,31,51,.13)}
+.side{grid-column:span 3;padding:20px 22px 14px;background:var(--white)}
+.side.back{grid-column:span 4;background:var(--ink);color:#fff}
+.side h2{font-size:1.7rem;margin:0}.side p{color:var(--slate);font-size:.95rem}.side.back p{color:rgba(255,255,255,.72)}
+.step{padding:16px 18px 24px 22px;background:var(--white);position:relative}
+.step.b{background:var(--ink);color:#fff}
+.step::before{content:"";display:block;width:13px;height:13px;border-radius:50%;background:var(--teal);margin-bottom:14px;position:relative;z-index:1}
+.step::after{content:"";position:absolute;left:22px;right:-22px;top:21.5px;height:2px;background:var(--teal)}
+.step:last-child::after{display:none}.step.b::before,.step.b::after{background:#62c7c2}.step.last-f::after{background:linear-gradient(90deg,var(--teal) 86%,#62c7c2 86%)}
+.step b{display:block;line-height:1.25;margin-bottom:5px}.step span{display:block;font-size:.93rem;line-height:1.4;color:var(--slate)}.step.b span{color:rgba(255,255,255,.76)}
+@media(max-width:860px){.job{display:block}.step{padding:12px 20px 14px 48px}.step::before{position:absolute;left:20px;top:17px;margin:0}.step::after{left:25.5px;right:auto;top:17px;bottom:-17px;width:2px;height:auto}.step.last-f::after{display:none}.side{padding:20px 20px 8px}}
+section{padding:60px 0}
+section.white{background:var(--white)}
+.sub{color:var(--ink-soft);max-width:38em;margin-bottom:26px}
+.ways{display:grid;grid-template-columns:1fr 1fr 1.15fr;gap:16px}
+.way{border:1.5px solid var(--line);border-radius:14px;padding:24px;display:flex;flex-direction:column;background:var(--white)}
+.way.both{background:var(--ink);color:#fff;border-color:var(--ink)}
+.way .big{font-size:1.75rem}.way .price{font-weight:600;margin:6px 0 12px}.way ul{list-style:none;margin:0 0 18px}.way li{padding:7px 0;border-top:1px solid var(--line);font-size:.97rem}.way.both li{border-color:rgba(255,255,255,.18)}
+.way a{margin-top:auto;font-weight:600}.way.both a{color:#8fdcd7}
+.also{margin-top:20px;color:var(--ink-soft)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center}
+.note{background:var(--white);border-radius:14px;box-shadow:0 14px 40px rgba(11,31,51,.12);padding:24px}
+.white .note{background:var(--paper);box-shadow:none;border:1px solid var(--line)}
+.note .tag{display:inline-block;background:#fff4d6;color:#5b4300;font-size:.82rem;font-weight:600;padding:3px 10px;border-radius:99px;margin-bottom:12px}
+.note h3{font-size:1.05rem;margin-bottom:10px}.note dl{display:grid;grid-template-columns:auto 1fr;gap:0 16px}.note dt,.note dd{padding:8px 0;border-top:1px solid var(--line)}.note dt{color:var(--slate)}.note dd{font-weight:500}
+.slot{border:2px dashed #b9892a;background:#fffaf0;border-radius:14px;padding:22px;color:#5b4300}
+.checks{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:22px}.checks div{border-top:3px solid var(--teal);padding-top:14px}
+.ask{background:linear-gradient(160deg,#07131f 0%,#0b1f33 50%,#0d3a42 100%);color:#fff}.ask .sub{color:rgba(255,255,255,.8)}
+.ask .talk{margin-top:22px;color:rgba(255,255,255,.8)}.ask .talk a{color:#9fddd9;font-weight:600}
+.faq{max-width:760px}.faq details{border-bottom:1px solid var(--line)}.faq summary{cursor:pointer;font-weight:600;padding:16px 0;list-style:none;display:flex;justify-content:space-between;gap:16px}.faq summary::-webkit-details-marker{display:none}.faq summary::after{content:"+";color:var(--teal);font-weight:700}.faq details[open]>summary::after{content:"\2212"}.faq details p{color:var(--ink-soft);padding-bottom:16px}
+footer{padding:26px 0 40px;font-size:.88rem;color:var(--slate)}footer p{margin:5px 0}
+@media(max-width:860px){.ways,.two,.checks{grid-template-columns:1fr}.two{gap:26px}nav .hide{display:none}section{padding:48px 0}.hero{padding-top:30px}}
+/* The "tell me what you need" form: homepage (#ask) and /start/ */
+.leadform { background: var(--white); color: var(--ink); border-radius: 14px; padding: 24px; max-width: 640px; text-align: left; box-shadow: 0 14px 40px rgba(11,31,51,0.16); }
+.leadform [hidden] { display: none !important; }
+.leadform fieldset { border: 0; margin: 0 0 18px; padding: 0; min-width: 0; }
+.leadform legend, .leadform .lbl { display: block; font-weight: 600; margin-bottom: 8px; padding: 0; font-size: 1rem; }
+.leadform .opt { font-weight: 400; color: var(--slate); }
+.leadform .chips { display: flex; flex-wrap: wrap; gap: 8px; margin: 0; }
+.leadform .chips label { position: relative; cursor: pointer; }
+.leadform .chips input { position: absolute; opacity: 0; inset: 0; width: 100%; height: 100%; margin: 0; cursor: pointer; }
+.leadform .chips span { display: flex; align-items: center; min-height: 44px; padding: 8px 15px; border: 1.5px solid var(--line); border-radius: 999px; background: var(--white); color: var(--ink); font-size: 0.95rem; font-weight: 500; line-height: 1.25; }
+.leadform .chips input:checked + span { background: var(--teal); border-color: var(--teal); color: #fff; }
+.leadform .chips input:focus-visible + span { outline: 3px solid var(--teal); outline-offset: 2px; }
+.leadform .tax summary { display: inline-flex; align-items: center; min-height: 44px; padding: 8px 15px; border: 1.5px solid var(--line); border-radius: 999px; font-size: 0.95rem; font-weight: 500; line-height: 1.25; cursor: pointer; list-style: none; }
+.leadform .tax summary::-webkit-details-marker { display: none; }
+.leadform .tax summary:focus-visible { outline: 3px solid var(--teal); outline-offset: 2px; }
+.leadform .tax[open] { flex-basis: 100%; }
+.leadform .tax[open] summary { border-color: var(--teal); color: var(--teal); }
+.leadform .tax p { margin: 8px 0 0; padding: 12px 14px; border-radius: 9px; background: var(--mist, #eef5f5); color: var(--ink); font-size: 0.95rem; }
+.leadform .tax a { color: var(--teal); font-weight: 600; }
+.leadform .two { display: grid; grid-template-columns: 1fr 1fr; gap: 0 14px; }
+.leadform .f { margin-bottom: 16px; min-width: 0; }
+.leadform .f input, .leadform .f select { width: 100%; font: inherit; font-size: 16px; padding: 11px 13px; min-height: 46px; border: 1.5px solid var(--line); border-radius: 9px; background: var(--white); color: var(--ink); }
+.leadform .f input:focus-visible, .leadform .f select:focus-visible { outline: 3px solid var(--teal-glow); border-color: var(--teal); }
+.leadform button { width: 100%; font: inherit; font-weight: 600; font-size: 1.05rem; min-height: 52px; border: 0; border-radius: 9px; background: var(--teal); color: #fff; cursor: pointer; }
+.leadform button:hover { background: var(--teal-deep); }
+.leadform button:focus-visible { outline: 3px solid var(--ink); outline-offset: 2px; }
+.leadform button[disabled] { opacity: .65; cursor: progress; }
+.leadform .err { background: #fdecea; color: #8a1c12; border-radius: 9px; padding: 11px 14px; margin: 0 0 14px; font-weight: 500; }
+.leadform .fine { color: var(--slate); font-size: 0.86rem; margin: 12px 0 0; }
+.leadform .fine a { color: var(--teal); }
+.leadform .hp { position: absolute; left: -9999px; }
+.leadform .done h3 { font-family: "Instrument Serif", Georgia, serif; font-weight: 400; font-size: 1.9rem; line-height: 1.1; margin: 0 0 10px; }
+.leadform .done p { color: var(--ink-soft); margin: 0 0 12px; }
+.leadform .done .costs { border-top: 1px solid var(--line); margin: 16px 0; padding-top: 14px; }
+.leadform .done .costs strong { display: block; color: var(--ink); }
+.leadform .done .cta, .leadform .done .btn { display: inline-block; background: transparent; color: var(--teal); border: 1.5px solid var(--teal); padding: 11px 18px; border-radius: 9px; font-weight: 600; text-decoration: none; }
+.contact .leadform { margin: 22px 0 26px; }
+.contact .talk { color: rgba(255,255,255,0.75); margin-bottom: 14px; }
+.contact .talk a { color: #9fddd9; font-weight: 600; }
+@media (max-width: 560px) { .leadform { padding: 20px 16px; } .leadform .two { grid-template-columns: 1fr; } }
+.leadform .done:focus { outline: none; }
+
+</style></head><body>
+<div class="draft"><div class="wrap">Draft homepage. Your live site hasn't changed.</div></div>
+<header><div class="wrap"><a class="name" href="#top">NOVA <em>HERITAGE</em> GROUP</a>
+<nav><a class="hide" href="#start">Pricing</a><a class="hide" href="https://tools.novaheritagegroupllc.com/">Free tools</a><a class="hide" href="https://portal.novaheritagegroupllc.com/login">Client login</a><a href="tel:+19132133503">(913) 213-3503</a><a class="btn hide" href="#ask">Get an answer</a></nav></div></header>
+<main id="top">
+<div class="hero"><div class="wrap">
+<h1>Your front office and back office, on autopilot.</h1>
+<p class="say">I follow up your calls, quotes and invoices. I keep your books, run your payroll and file your taxes. One person to call, one monthly price.</p>
+<div class="acts"><a class="btn" href="#ask">Tell me what you need</a><a class="btn line" href="#start">See prices</a></div>
+<div class="job" role="group" aria-label="One job, from the missed call to the tax return">
+<div class="side"><h2>Front office</h2><p>What your customers see</p></div>
+<div class="side back"><h2>Back office</h2><p>What you get to keep</p></div>
+<div class="step"><b>You miss a call</b><span>They get a text back in seconds.</span></div>
+<div class="step"><b>A quote goes quiet</b><span>It's followed up on days 2, 7 and 14.</span></div>
+<div class="step last-f"><b>An invoice is due</b><span>Your customer gets a reminder before and after.</span></div>
+<div class="step b"><b>The money lands</b><span>It's matched in your books.</span></div>
+<div class="step b"><b>Payday comes</b><span>Payroll runs and the payroll taxes are filed.</span></div>
+<div class="step b"><b>The month ends</b><span>Books closed by the 5th, or that month is free.</span></div>
+<div class="step b"><b>Tax time</b><span>Your return starts from books that are done.</span></div>
+</div></div></div>
+
+<section class="white" id="start"><div class="wrap"><h2>Start with the side that hurts</h2>
+<p class="sub">Month to month, 30 days' notice, and every price is on the site.</p>
+<div class="ways">
+<div class="way"><div class="big">Front office</div><div class="price">From $199 a month</div><ul><li>Missed calls and web leads answered by text</li><li>Open quotes followed up</li><li>Invoice reminders</li></ul><a href="#ask">Get my front office price</a></div>
+<div class="way"><div class="big">Back office</div><div class="price">From $149 a month</div><ul><li>Books kept and closed by the 5th</li><li>Payroll and sales tax</li><li>Business and personal returns</li></ul><a href="#ask">Get my back office price</a></div>
+<div class="way both"><div class="big">Both, run together</div><div class="price">$1,795 a month + $2,500 setup</div><ul><li>Everything in the front office, answered in one inbox</li><li>Books, payroll and sales tax for up to 5 on payroll</li><li>One dashboard and a review call each month</li></ul><a href="#ask">See if it fits my business</a></div>
+</div>
+<p class="also">Need more customers first? I run Google profiles, reviews, ads and email too, from $250 a month plus setup, and I can see in your books which ones paid off. <a href="#start">See every plan and price</a></p>
+</div></section>
+
+<section><div class="wrap two">
+<div><h2>What you'd read on Monday morning</h2><p class="sub">One short note covers both offices, so you know who needs a call and what's in the bank before the first job.</p><p>Nothing goes to your customers in your name until you've approved how it reads.</p></div>
+<div class="note"><span class="tag">Sample with made-up numbers</span><h3>Your week, Sample Plumbing Co.</h3><dl><dt>Calls</dt><dd>9 missed, 9 texted back, 4 booked</dd><dt>Quotes</dt><dd>6 followed up, 2 said yes</dd><dt>Invoices</dt><dd>$3,140 came in after reminders</dd><dt>Bank</dt><dd>$21,480, with $6,200 due out Friday</dd><dt>Needs you</dt><dd>Call Dana back about the water heater</dd></dl></div>
+</div></section>
+
+<section class="white"><div class="wrap two">
+<div><h2>I'm Greg. I do the work myself.</h2><p>I come from accounting and from marketing data and analytics, so I'm not guessing whether your marketing works. I can see it in your books.</p><p style="margin-top:12px">I hold a B.S. in accounting and an M.A. in economics, and I'm a QuickBooks Online ProAdvisor. I'm in Lee's Summit, Missouri, and I work with home service companies and other small businesses across the U.S.</p></div>
+<div class="slot"><strong>Client example goes here.</strong><p style="margin-top:6px">One client's before and after, in their own numbers. This box stays off the live site until that client says yes in writing.</p></div>
+</div></section>
+
+<section><div class="wrap"><h2>Not ready to buy? Start free.</h2><div class="checks"><div><strong>Front Office Check</strong><p>I call your business the way a customer would, check your website and Google profile, and send you what I'd fix first.</p></div><div><strong>Books Health Check</strong><p>I look at your QuickBooks, read only, and tell you what's behind and what it would cost to catch up.</p></div></div></div></section>
+
+<section class="ask" id="ask"><div class="wrap"><h2>Tell me what's eating your week</h2><p class="sub">It takes about a minute. You'll see what it usually costs right away, and I'll write back with what I'd do. No call needed.</p>
+<form class="leadform" id="lead" action="https://tools.novaheritagegroupllc.com/lead" method="post">
+      <fieldset>
+        <legend>What do you need help with?</legend>
+        <div class="chips">
+          <label><input type="checkbox" name="topic_books"><span>Books that are behind or messy</span></label>
+          <label><input type="checkbox" name="topic_ten99"><span>1099s for contractors</span></label>
+          <label><input type="checkbox" name="topic_payroll"><span>Payroll</span></label>
+          <label><input type="checkbox" name="topic_calls"><span>Missed calls and quote follow-ups</span></label>
+          <label><input type="checkbox" name="topic_customers"><span>Getting more customers</span></label>
+          <label><input type="checkbox" name="topic_office"><span>All of it, front office and books</span></label>
+          <label><input type="checkbox" name="topic_other"><span>Something else (I'll ask)</span></label>
+          <details class="tax" id="lf-tax"><summary>Taxes or an IRS letter</summary><p>Personal returns start at $199 ($349 with a side business) and business returns at $850. Answering an IRS letter is $150. I take tax questions by phone, not on this form: call <a href="tel:+19132133503">(913) 213-3503</a> or <a href="https://calendly.com/greg-novaheritagegroupllc/fit-call" target="_blank" rel="noopener">pick a time</a>.</p></details>
+        </div>
+      </fieldset>
+      <div class="two">
+        <div class="f"><label class="lbl" for="lf-name">First name</label><input id="lf-name" name="first_name" autocomplete="given-name" maxlength="40" required></div>
+        <div class="f"><label class="lbl" for="lf-email">Email</label><input id="lf-email" name="email" type="email" autocomplete="email" maxlength="200" required></div>
+      </div>
+      <div class="f"><label class="lbl" for="lf-biz">Business name <span class="opt">(optional)</span></label><input id="lf-biz" name="business" autocomplete="organization" maxlength="100"></div>
+      <div class="two">
+        <div class="f"><label class="lbl" for="lf-size">People on payroll <span class="opt">(optional)</span></label><select id="lf-size" name="size"><option value="">Pick one</option><option value="solo">Just me</option><option value="1-5">1 to 5</option><option value="6-15">6 to 15</option><option value="16+">More than 15</option></select></div>
+        <div class="f"><label class="lbl" for="lf-when">When do you need it? <span class="opt">(optional)</span></label><select id="lf-when" name="when"><option value="">Pick one</option><option value="now">This week</option><option value="month">This month</option><option value="later">Just comparing</option></select></div>
+      </div>
+      <fieldset>
+        <legend>How should I answer?</legend>
+        <div class="chips">
+          <label><input type="radio" name="contact" value="email" checked><span>By email</span></label>
+          <label><input type="radio" name="contact" value="call"><span>Call me</span></label>
+        </div>
+      </fieldset>
+      <div class="f phone"><label class="lbl" for="lf-phone">Phone <span class="opt">(for the call)</span></label><input id="lf-phone" name="phone" type="tel" autocomplete="tel" maxlength="30"></div>
+      <input class="hp" name="hp_note" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <input type="hidden" name="source" value=""><input type="hidden" name="campaign"><input type="hidden" name="page"><input type="hidden" name="check">
+      <p class="err" role="alert" hidden></p>
+      <button data-label="Get my answer">Get my answer</button>
+      <p class="fine">I read every one myself. No mailing list and no texts. <a href="/privacy/">Privacy</a></p>
+    </form>
+<p class="talk">Rather talk now? <a href="https://calendly.com/greg-novaheritagegroupllc/fit-call" target="_blank" rel="noopener">Book a free 15-minute call</a> or call <a href="tel:+19132133503">(913) 213-3503</a>.</p>
+<div id="mails" hidden><span id="owner-mail"></span><span id="greg-mail"></span></div></div></section>
+
+<section class="white"><div class="wrap faq"><h2>Questions owners ask first</h2>
+<details open><summary>I already have an accountant. Do I have to switch?</summary><p>No. Keep them. I can run only your front office, or hand them clean books every month.</p></details>
+<details><summary>Who actually does the work?</summary><p>I do, with AI tools I set up and check. You approve what goes out in your name.</p></details>
+<details><summary>How soon can we start?</summary><p>Books can start once I have access to QuickBooks and your bank feeds. Front office tools have a start date in writing before you pay.</p></details>
+<details><summary>Is there a contract?</summary><p>It's month to month. Give me 30 days' notice and you're done.</p></details>
+<details><summary>Are you a CPA?</summary><p>No, and I'm not a CPA firm. I keep books, run payroll and prepare tax returns. I don't do audits, reviews or legal advice.</p></details>
+</div></section>
+</main>
+<footer><div class="wrap"><p>© 2026 Nova Heritage Group LLC · Lee's Summit, MO · Keep more of what you build.</p><p>Nova Heritage Group LLC is not a CPA firm and does not provide audit, review, compilation, or other attest services, or legal advice.</p></div></footer>
+<script>// ../../user/nhg-apps/nhg-microbase/src/util.ts
+function prettyPhone(e164) {
+  const d = (e164 ?? "").replace(/\D/g, "").slice(-10);
+  return d.length === 10 ? `(${d.slice(0, 3)}) ${d.slice(3, 6)}-${d.slice(6)}` : e164 ?? "";
+}
+
+// ../../user/nhg-apps/nhg-tools/src/estimator.ts
+var CALL_URL = "https://calendly.com/greg-novaheritagegroupllc/fit-call";
+
+// ../../user/nhg-apps/nhg-tools/src/lead.ts
+var TOPICS = [
+  { key: "books", label: "Books that are behind or messy", price: "Monthly books start at $149 for a simple business and run $500 with payroll, plus $250 setup. Catching up starts at about $112 for each month behind, quoted as one fixed price before I start." },
+  { key: "ten99", label: "1099s for contractors", price: "1099s are $125 for up to 5 forms and $15 each after that, W-9s included. They're free with any monthly plan started by January 15, 2027.", until: "2027-01-15", after: "1099s are $125 for up to 5 forms and $15 each after that, W-9s included." },
+  { key: "payroll", label: "Payroll", price: "Payroll starts at $175 a month on its own. It's included in the $500 monthly plan with your books, which has a $250 setup fee." },
+  { key: "calls", label: "Missed calls and quote follow-ups", price: "Answering missed calls and web leads by text is $199 a month with no setup fee. Quote follow-ups are $499 a month plus $1,500 setup." },
+  { key: "customers", label: "Getting more customers", price: "Marketing starts at $250 a month plus $399 setup for your Google profile and reviews." },
+  { key: "office", label: "All of it, front office and books", price: "Front office and back office together is $1,795 a month plus $2,500 setup with up to 5 people on payroll, and $2,295 a month plus $2,500 setup with 6 to 15." },
+  { key: "other", label: "Something else", price: "" }
+];
+var SIZES = { solo: "Just the owner", "1-5": "1 to 5 on payroll", "6-15": "6 to 15 on payroll", "16+": "More than 15 on payroll" };
+var WHENS = { now: "This week", month: "This month", later: "Just comparing" };
+var CHECKS = { "front-office": "Free Front Office Check", books: "Free Books Health Check" };
+var HOLIDAYS = new Set(["2027-01-01", "2027-01-18", "2027-02-15", "2027-05-31", "2027-07-05", "2027-09-06", "2027-11-25", "2027-12-24", "2027-12-31"]);
+function replyBy(from, notBefore = "") {
+  const d = new Date(`${from}T12:00:00Z`);
+  do
+    d.setUTCDate(d.getUTCDate() + 1);
+  while ([0, 6].includes(d.getUTCDay()) || HOLIDAYS.has(d.toISOString().slice(0, 10)));
+  const day = d.toISOString().slice(0, 10);
+  return notBefore > day ? notBefore : day;
+}
+var longDay = (iso) => new Date(`${iso}T12:00:00Z`).toLocaleDateString("en-US", { weekday: "long", month: "long", day: "numeric", timeZone: "UTC" });
+function answerFor(first, keys, contact, day, notBefore = "") {
+  const lines = TOPICS.filter((t) => keys.includes(t.key) && t.price).map((t) => ({ label: t.label, price: t.until && day > t.until ? t.after ?? t.price : t.price }));
+  return { first, by: longDay(replyBy(day, notBefore)), contact, lines, book: `${CALL_URL}?utm_source=leadform&utm_campaign=thanks` };
+}
+function autoReplyText(a) {
+  const next = a.contact === "call" ? `I'll call you by ${a.by}. If you'd rather pick the time yourself, here's my calendar: ${a.book}` : `If you'd rather talk it through, pick a time that suits you: ${a.book}`;
+  return `Hi ${a.first},
+
+Your note reached me. I read these myself, and you'll hear from me by ${a.by} with what I'd do, what it would cost, and whether you need me at all.
+${a.lines.length ? `
+So you're not waiting on a price:
+
+${a.lines.map((l) => `${l.label}: ${l.price}`).join(`
+
+`)}
+` : ""}
+${next}
+
+Please don't email Social Security numbers, bank details or tax papers. When it's time for those, I'll send you a secure way to share them.
+
+Greg
+Nova Heritage Group LLC
+(913) 213-3503
+
+You got this one email because someone filled in the form at novaheritagegroupllc.com with this address. If that wasn't you, ignore it and you won't hear from me again. Nova Heritage Group LLC is not a CPA firm.`;
+}
+var labels = (keys) => TOPICS.filter((t) => keys.includes(t.key)).map((t) => t.label);
+function noticeText(l, by) {
+  return `${l.flagged ? `This one looks like spam (a link in the business name), so no automatic reply went out.
+
+` : ""}Name: ${l.first_name}
+Business: ${l.business || "not given"}
+Email: ${l.email}
+Phone: ${l.phone ? prettyPhone(l.phone) : "not given"}
+Wants: ${labels(l.topics.split(",")).join("; ")}
+Answer by: ${l.contact === "call" ? "phone call" : "email"}
+Promised: an answer by ${by}
+Source: ${l.source || "website"}${l.campaign ? ` / ${l.campaign}` : ""}
+Page: ${l.page || "not given"}
+Lead number: ${l.id}
+
+Details: ${l.detail || "none picked"}
+
+Reply to this email to answer them. The form takes no tax details, so ask for those by phone or on a call.`;
+}
+
+// preview.ts
+var HOLD = "2027-01-04";
+window.LEAD_PREVIEW = async (d) => {
+  const g = (k) => (d.get(k) ?? "").trim();
+  const keys = g("topics").split(","), contact = g("contact") === "call" ? "call" : "email";
+  const day = new Date().toLocaleDateString("en-CA", { timeZone: "America/Chicago" });
+  const a = answerFor(g("first_name"), keys, contact, day, HOLD);
+  await new Promise((r) => setTimeout(r, 500));
+  const lead = { id: 1, first_name: g("first_name"), email: g("email"), business: g("business"), phone: g("phone"), contact, topics: keys.join(","), detail: [CHECKS[g("check")], SIZES[g("size")], WHENS[g("when")] && `Needs it: ${WHENS[g("when")]}`].filter(Boolean).join("; "), source: "gbp", campaign: "jan-1099", page: "/start/", flagged: 0, created_at: new Date().toISOString() };
+  const by = a.by;
+  const show = (id, t) => {
+    document.getElementById(id).textContent = t;
+  };
+  show("owner-mail", autoReplyText(a));
+  show("greg-mail", noticeText(lead, by));
+  document.getElementById("mails").hidden = false;
+  return { ok: true, ...a };
+};
+</script><script>/* The "tell me what you need" form. It works without this file too (the form then posts to a plain page).
+ * With it: remembers which ad, post or page someone came from, sends without leaving the page, and shows the answer. */
+(function () {
+  var KEY = 'nhg-from';
+  var q = new URLSearchParams(location.search);
+  var from = {};
+  try { from = JSON.parse(sessionStorage.getItem(KEY) || '{}'); } catch (e) {}
+  if (q.get('utm_source') || q.get('gclid')) {
+    from = { source: q.get('utm_source') || 'gads', campaign: q.get('utm_campaign') || '' };
+    try { sessionStorage.setItem(KEY, JSON.stringify(from)); } catch (e) {}
+  }
+
+  function el(tag, text, cls) { var n = document.createElement(tag); if (text) n.textContent = text; if (cls) n.className = cls; return n; }
+
+  document.querySelectorAll('form.leadform').forEach(function (form) {
+    var opened = Date.now(), err = form.querySelector('.err'), btn = form.querySelector('button'), phone = form.querySelector('.phone');
+    form.elements.source.value = from.source || form.elements.source.value;
+    form.elements.campaign.value = from.campaign || '';
+    form.elements.page.value = location.pathname;
+    form.noValidate = true;
+    (q.get('topic') || '').split(',').forEach(function (t) { var c = /^[a-z0-9]+$/.test(t) && form.elements['topic_' + t]; if (c) c.checked = true; });
+    if (/^(front-office|books)$/.test(q.get('check') || '')) form.elements.check.value = q.get('check');
+    if (/\btax\b/.test(q.get('topic') || '')) form.querySelector('.tax').open = true;
+
+    function call() { return form.querySelector('[name=contact][value=call]').checked; }
+    function showPhone() { phone.hidden = !call(); }
+    form.addEventListener('change', showPhone);
+    showPhone();
+
+    function fail(msg, field) { err.textContent = msg; err.hidden = false; btn.disabled = false; btn.textContent = btn.dataset.label; if (field) field.focus(); else err.scrollIntoView({ block: 'nearest' }); }
+
+    form.addEventListener('submit', function (ev) {
+      ev.preventDefault();
+      err.hidden = true;
+      var topics = [].slice.call(form.querySelectorAll('[name^=topic_]:checked')).map(function (c) { return c.name.slice(6); });
+      if (!topics.length) return fail('Pick at least one thing you need help with.', form.querySelector('[name^=topic_]'));
+      if (!form.elements.first_name.value.trim()) return fail('Please add your first name.', form.elements.first_name);
+      if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(form.elements.email.value.trim())) return fail('Please check your email address.', form.elements.email);
+      if (call() && form.elements.phone.value.replace(/\D/g, '').length < 10) return fail('Please add a phone number so I can call you, or pick email.', form.elements.phone);
+      var data = new URLSearchParams(new FormData(form));
+      data.set('topics', topics.join(','));
+      data.set('took', String(Date.now() - opened));
+      btn.disabled = true;
+      btn.textContent = 'Sending...';
+      var sending = window.LEAD_PREVIEW ? window.LEAD_PREVIEW(data) : fetch(form.action, { method: 'POST', headers: { accept: 'application/json' }, body: data }).then(function (r) { return r.json(); });
+      Promise.resolve(sending).then(function (a) {
+        if (!a.ok) return fail(a.error || 'That didn\'t go through. Please call me at (913) 213-3503.');
+        if (window.gtag) gtag('event', 'generate_lead', { method: 'lead_form', lead_source: form.elements.source.value || 'website', page_path: location.pathname });
+        show(a);
+      }).catch(function () { fail('That didn\'t go through. Try once more, or call me at (913) 213-3503.'); });
+    });
+
+    function show(a) {
+      var d = el('div', '', 'done');
+      d.tabIndex = -1;
+      d.appendChild(el('h3', 'Thanks, ' + a.first + '. I have it.'));
+      d.appendChild(el('p', 'I read these myself. ' + (a.contact === 'call' ? 'I\'ll call you by ' : 'You\'ll hear from me by email by ') + a.by + ' with what I\'d do, what it would cost, and whether you need me at all.'));
+      if (a.lines.length) {
+        var c = el('div', '', 'costs');
+        a.lines.forEach(function (l) { var p = el('p'); p.appendChild(el('strong', l.label)); p.appendChild(document.createTextNode(l.price)); c.appendChild(p); });
+        d.appendChild(c);
+      }
+      var b = el('a', 'Rather talk? Pick a time', 'btn');
+      b.href = a.book; b.target = '_blank'; b.rel = 'noopener';
+      d.appendChild(b);
+      form.replaceChildren(d);
+      d.focus({ preventScroll: true });
+      form.scrollIntoView({ block: 'center' });
+    }
+  });
+})();
+</script>
+</body></html>
