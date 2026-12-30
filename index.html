@@ -553,6 +553,7 @@
       .brand img { width: 32px; height: 32px; }
     }
     @media (max-width: 430px) { nav a[href="#pricing"] { display: none; } }
+    @media (max-width: 480px) { .brand { font-size: 0; gap: 0; } } /* keeps the Menu button on screen on phones */
     .nav-menu { display: none; font: inherit; font-size: 0.9rem; font-weight: 600; padding: 8px 12px; border-radius: 8px; border: 1px solid var(--line); background: var(--white); color: var(--ink); cursor: pointer; }
     .mobile-menu { display: none; }
     @media (max-width: 760px) {
@@ -655,6 +656,7 @@
     gtag('config', 'G-1VJN5Z1L94');
   </script>
   <script src="/assets/track.js" defer></script>
+  <link rel="stylesheet" href="/assets/lead-form.css">
 </head>
 <body>
 
@@ -676,11 +678,12 @@
       <a class="nav-hide" href="https://tools.novaheritagegroupllc.com/">Free tools</a>
       <a class="nav-login nav-hide" href="https://portal.novaheritagegroupllc.com/login" rel="noopener">Client login</a>
       <a class="nav-phone" href="tel:+19132133503">(913) 213-3503</a>
-      <a class="nav-cta" href="https://calendly.com/greg-novaheritagegroupllc/fit-call" target="_blank" rel="noopener">Book a call</a>
+      <a class="nav-cta" href="#ask">Get an answer</a>
       <button class="nav-menu" type="button" aria-expanded="false" aria-controls="mobileMenu">Menu</button>
     </nav>
   </div>
   <div class="mobile-menu" id="mobileMenu" hidden>
+    <a href="#ask">Tell me what you need</a>
     <a href="#plan-finder">Find your plan</a>
     <a href="#ai-employees">AI employees</a>
     <a href="#services">Services</a>
@@ -703,8 +706,8 @@
     <p class="lede rise-delay-2">I'm a fractional AI operator and bookkeeper for small businesses. I set up and run AI employees that follow up your quotes, remind customers about invoices and answer when you can't, from $499 a month, often less than a part-time hire. I also keep your books, run payroll and prepare your returns, from $149 a month, and help you grow from the same numbers with Google ads, reviews, social posts and email. Built for home service businesses and open to any small business, in Kansas City or anywhere in the U.S.</p>
     <a class="season rise-delay-2" href="#offer" style="text-decoration:none;">Free 1099 filing when you start a monthly plan by January 15 →</a>
     <div class="cta-row rise-delay-2">
-      <a class="cta" href="https://calendly.com/greg-novaheritagegroupllc/fit-call" target="_blank" rel="noopener">Book a free 15-minute call</a>
-      <a class="cta ghost" href="#free-check">Get a free Front Office Check</a>
+      <a class="cta" href="#ask">Tell me what you need</a>
+      <a class="cta ghost" href="https://calendly.com/greg-novaheritagegroupllc/fit-call" target="_blank" rel="noopener">Or book a free 15-minute call</a>
     </div>
     <p class="rise-delay-2 finder-hint"><a href="#plan-finder">Find your plan in 30 seconds</a> <span aria-hidden="true">·</span> <a href="#pricing">See plans from $149/mo</a> <span aria-hidden="true">·</span> <a href="#marketing">Marketing from $250/mo</a> <span aria-hidden="true">·</span> <a href="#ai-employees">AI employees from $499/mo</a> <span aria-hidden="true">·</span> <a href="#projects">Growth Audit, $499</a> <span aria-hidden="true">·</span> <a href="#free-check">Free Front Office Check</a></p>
   </div>
@@ -1226,7 +1229,7 @@
           <li>If your website is holding you back, a free homepage concept made from your public site</li>
           <li>Which AI employee would save you the most, and what it costs next to a hire</li>
         </ul>
-        <a class="cta" href="https://calendly.com/greg-novaheritagegroupllc/fit-call" target="_blank" rel="noopener">Request a Front Office Check</a>
+        <a class="cta" href="/start/?topic=calls&amp;check=front-office">Request a Front Office Check</a>
       </div>
       <div class="check">
         <span class="free">Free</span>
@@ -1237,7 +1240,7 @@
           <li>Reconciliation gaps and anything that would trip up a return</li>
           <li>A fixed price for catch-up and monthly service</li>
         </ul>
-        <a class="cta" href="https://calendly.com/greg-novaheritagegroupllc/fit-call" target="_blank" rel="noopener">Request a Health Check</a>
+        <a class="cta" href="/start/?topic=books&amp;check=books">Request a Health Check</a>
       </div>
       <div class="check">
         <span class="free">Free</span>
@@ -1324,13 +1327,48 @@
   </div>
 </section>
 
-<section id="contact" class="contact">
+<section id="contact" class="contact"><span id="ask" style="position:absolute;top:0"></span>
   <div class="wrap">
-    <h2>Let's automate your front office and your accounting</h2>
-    <p class="sub">Tell me which job eats your week, what's behind and where you want to grow. I'll give you the plan, a fixed number and a start date.</p>
-    <p style="margin-bottom:16px;">
-      <a class="cta" href="https://calendly.com/greg-novaheritagegroupllc/fit-call" target="_blank" rel="noopener">Book a free 15-minute call</a>
-    </p>
+    <h2>Tell me what's eating your week</h2>
+    <p class="sub">It takes about a minute. You'll see what it usually costs right away, and I'll write back with what I'd do. No call needed.</p>
+    <form class="leadform" id="lead" action="https://tools.novaheritagegroupllc.com/lead" method="post">
+      <fieldset>
+        <legend>What do you need help with?</legend>
+        <div class="chips">
+          <label><input type="checkbox" name="topic_books"><span>Books that are behind or messy</span></label>
+          <label><input type="checkbox" name="topic_ten99"><span>1099s for contractors</span></label>
+          <label><input type="checkbox" name="topic_payroll"><span>Payroll</span></label>
+          <label><input type="checkbox" name="topic_calls"><span>Missed calls and quote follow-ups</span></label>
+          <label><input type="checkbox" name="topic_customers"><span>Getting more customers</span></label>
+          <label><input type="checkbox" name="topic_office"><span>All of it, front office and books</span></label>
+          <label><input type="checkbox" name="topic_other"><span>Something else (I'll ask)</span></label>
+          <details class="tax" id="lf-tax"><summary>Taxes or an IRS letter</summary><p>Personal returns start at $199 ($349 with a side business) and business returns at $850. Answering an IRS letter is $150. I take tax questions by phone, not on this form: call <a href="tel:+19132133503">(913) 213-3503</a> or <a href="https://calendly.com/greg-novaheritagegroupllc/fit-call" target="_blank" rel="noopener">pick a time</a>.</p></details>
+        </div>
+      </fieldset>
+      <div class="two">
+        <div class="f"><label class="lbl" for="lf-name">First name</label><input id="lf-name" name="first_name" autocomplete="given-name" maxlength="40" required></div>
+        <div class="f"><label class="lbl" for="lf-email">Email</label><input id="lf-email" name="email" type="email" autocomplete="email" maxlength="200" required></div>
+      </div>
+      <div class="f"><label class="lbl" for="lf-biz">Business name <span class="opt">(optional)</span></label><input id="lf-biz" name="business" autocomplete="organization" maxlength="100"></div>
+      <div class="two">
+        <div class="f"><label class="lbl" for="lf-size">People on payroll <span class="opt">(optional)</span></label><select id="lf-size" name="size"><option value="">Pick one</option><option value="solo">Just me</option><option value="1-5">1 to 5</option><option value="6-15">6 to 15</option><option value="16+">More than 15</option></select></div>
+        <div class="f"><label class="lbl" for="lf-when">When do you need it? <span class="opt">(optional)</span></label><select id="lf-when" name="when"><option value="">Pick one</option><option value="now">This week</option><option value="month">This month</option><option value="later">Just comparing</option></select></div>
+      </div>
+      <fieldset>
+        <legend>How should I answer?</legend>
+        <div class="chips">
+          <label><input type="radio" name="contact" value="email" checked><span>By email</span></label>
+          <label><input type="radio" name="contact" value="call"><span>Call me</span></label>
+        </div>
+      </fieldset>
+      <div class="f phone"><label class="lbl" for="lf-phone">Phone <span class="opt">(for the call)</span></label><input id="lf-phone" name="phone" type="tel" autocomplete="tel" maxlength="30"></div>
+      <input class="hp" name="hp_note" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <input type="hidden" name="source" value=""><input type="hidden" name="campaign"><input type="hidden" name="page"><input type="hidden" name="check">
+      <p class="err" role="alert" hidden></p>
+      <button data-label="Get my answer">Get my answer</button>
+      <p class="fine">I read every one myself. No mailing list and no texts. <a href="/privacy/">Privacy</a></p>
+    </form>
+    <p class="talk">Rather talk now? <a href="https://calendly.com/greg-novaheritagegroupllc/fit-call" target="_blank" rel="noopener">Book a free 15-minute call</a> or call <a href="tel:+19132133503">(913) 213-3503</a>.</p>
     <a class="mail" href="mailto:greg@novaheritagegroupllc.com">greg@novaheritagegroupllc.com</a>
     <p class="meta">Nova Heritage Group LLC · Lee's Summit, MO · <a href="tel:+19132133503" style="color:inherit">(913) 213-3503</a> · <a href="https://www.facebook.com/NovaHeritageGroupLLC" target="_blank" rel="noopener" style="color:inherit">Facebook</a></p>
   </div>
@@ -1504,5 +1542,6 @@
   f.addEventListener("input", run); run();
 })();
 </script>
+<script src="/assets/lead-form.js" defer></script>
 </body>
 </html>
