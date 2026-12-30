@@ -553,6 +553,7 @@
       .brand img { width: 32px; height: 32px; }
     }
     @media (max-width: 430px) { nav a[href="#pricing"] { display: none; } }
+    @media (max-width: 480px) { .brand { font-size: 0; gap: 0; } } /* keeps the Menu button on screen on phones */
     .nav-menu { display: none; font: inherit; font-size: 0.9rem; font-weight: 600; padding: 8px 12px; border-radius: 8px; border: 1px solid var(--line); background: var(--white); color: var(--ink); cursor: pointer; }
     .mobile-menu { display: none; }
     @media (max-width: 760px) {
@@ -682,6 +683,7 @@
     </nav>
   </div>
   <div class="mobile-menu" id="mobileMenu" hidden>
+    <a href="#ask">Tell me what you need</a>
     <a href="#plan-finder">Find your plan</a>
     <a href="#ai-employees">AI employees</a>
     <a href="#services">Services</a>
@@ -1339,7 +1341,7 @@
           <label><input type="checkbox" name="topic_payroll"><span>Payroll</span></label>
           <label><input type="checkbox" name="topic_calls"><span>Missed calls and quote follow-ups</span></label>
           <label><input type="checkbox" name="topic_customers"><span>Getting more customers</span></label>
-          <label><input type="checkbox" name="topic_office"><span>The whole office side</span></label>
+          <label><input type="checkbox" name="topic_office"><span>All of it, front office and books</span></label>
           <label><input type="checkbox" name="topic_other"><span>Something else</span></label>
         </div>
       </fieldset>

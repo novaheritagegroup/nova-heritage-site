@@ -32,3 +32,4 @@
 .contact .talk { color: rgba(255,255,255,0.75); margin-bottom: 14px; }
 .contact .talk a { color: #9fddd9; font-weight: 600; }
 @media (max-width: 560px) { .leadform { padding: 20px 16px; } .leadform .two { grid-template-columns: 1fr; } }
+.leadform .done:focus { outline: none; }
