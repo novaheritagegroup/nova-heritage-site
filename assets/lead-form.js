@@ -33,7 +33,7 @@
       ev.preventDefault();
       err.hidden = true;
       var topics = [].slice.call(form.querySelectorAll('[name^=topic_]:checked')).map(function (c) { return c.name.slice(6); });
-      if (!topics.length) return fail('Pick at least one thing you need help with.', form.querySelector('[name^=topic_]'));
+      if (!topics.length) return fail(form.querySelector('.tax').open ? 'For taxes, call (913) 213-3503 or pick a time above. To send this form, pick something else you need too.' : 'Pick at least one thing you need help with.', form.querySelector('[name^=topic_]'));
       if (!form.elements.first_name.value.trim()) return fail('Please add your first name.', form.elements.first_name);
       if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(form.elements.email.value.trim())) return fail('Please check your email address.', form.elements.email);
       if (call() && form.elements.phone.value.replace(/\D/g, '').length < 10) return fail('Please add a phone number so I can call you, or pick email.', form.elements.phone);
