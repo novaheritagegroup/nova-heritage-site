@@ -116,3 +116,13 @@ footer div { margin: 4px 0; }
   body { padding-bottom: 72px; }
 }
 .offer-strip { background: var(--teal-glow); color: var(--ink); font-weight: 600; text-align: center; padding: 12px 0; }
+
+/* Footer links to every service, tables that stay readable on a phone, and small source notes */
+.foot-links { display: flex; flex-wrap: wrap; gap: 4px 16px; margin-bottom: 12px; }
+.foot-links a { color: var(--slate); font-size: 0.88rem; padding: 6px 0; }
+.table-scroll { overflow-x: auto; margin: 0 0 16px; }
+.table-scroll table { min-width: 500px; }
+.table-scroll table.fit { min-width: 0; }
+.table-scroll th { white-space: normal; }
+@media (max-width: 560px) { .table-scroll table.fit { font-size: 0.88rem; } .table-scroll table.fit th, .table-scroll table.fit td { padding: 10px 5px; } }
+.source-note { font-size: 0.88rem; color: var(--slate); }
