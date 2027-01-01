@@ -89,8 +89,8 @@ section{padding:64px 0}
 .office li{padding:18px 0;border-top:1px solid var(--line)}
 .back li{border-color:rgba(255,255,255,.2)}
 .office li b{display:block;font-size:1.06rem}
-.office li>span{display:block;color:var(--slate);margin-bottom:12px}
-.back li>span{color:rgba(255,255,255,.76)}
+.office li>div>span{display:block;color:var(--slate);margin-bottom:12px}
+.back li>div>span{color:rgba(255,255,255,.76)}
 .slip{background:var(--paper);border-radius:10px;padding:13px 15px;font-size:.95rem;line-height:1.4;color:var(--ink)}
 .back .slip{background:#fff}
 .slip p{display:flex;justify-content:space-between;gap:14px;padding:3px 0}
@@ -108,7 +108,7 @@ section{padding:64px 0}
 .meter i.k{background:var(--teal)}
 .sum{margin-top:18px;color:var(--ink-soft)}
 .sum a{font-weight:600}
-@media(min-width:860px){.job{grid-template-columns:1fr 1.12fr}.office{padding:36px 34px 20px}.office li{display:grid;grid-template-columns:1fr 1.15fr;gap:22px;align-items:center}.office li>span{margin:0}}
+@media(min-width:860px){.job{grid-template-columns:1fr 1.12fr}.office{padding:36px 34px 20px}.office li{display:grid;grid-template-columns:1fr 1.15fr;gap:22px;align-items:center}.office li>div>span{margin:0}}
 
 /* Ways to start */
 .ways{display:grid;gap:16px}
