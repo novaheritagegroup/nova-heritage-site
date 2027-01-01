@@ -211,7 +211,8 @@ footer p{margin-top:8px;max-width:60em}
 .rows details[open] summary::after{content:"\2212"}
 .rows summary b{font-size:1.1rem}
 .rows summary strong{font-size:1.1rem;white-space:nowrap;text-align:right}
-.rows summary span{color:var(--slate);grid-column:1/3;line-height:1.4}
+.rows summary span{color:var(--slate);grid-column:1;line-height:1.4}
+.rows summary em{font-style:normal;color:var(--slate);font-size:.94rem;text-align:right;white-space:nowrap;grid-column:2;line-height:1.5}
 .rows .in{padding:0 0 22px;max-width:46em}
 .rows ul{padding-left:20px;margin-bottom:12px}
 .rows li{margin:6px 0}
