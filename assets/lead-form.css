@@ -44,6 +44,7 @@
 .leadform .extra[open] > summary { margin-bottom: 6px; }
 .leadform .more { margin: 2px 0 0; }
 /* On a service page */
-.ask, #step1 { scroll-margin-top: 84px; }
+.ask, #step1 { scroll-margin-top: 68px; }
 .ask .leadform { max-width: none; margin-top: 18px; border: 1px solid var(--line); box-shadow: none; }
+.sticky-call .btn { flex: 1 1 auto; padding: 12px 8px; white-space: nowrap; }
 .sticky-call.off { display: none; }
