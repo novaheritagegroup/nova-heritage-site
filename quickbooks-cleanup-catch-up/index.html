@@ -133,6 +133,7 @@
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
   <noscript><link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet"></noscript>
   <link rel="stylesheet" href="/assets/pages.css">
+  <link rel="stylesheet" href="/assets/lead-form.css">
   <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-1VJN5Z1L94"></script>
   <script>
@@ -167,11 +168,59 @@
     <h1>Catch-up bookkeeping and QuickBooks cleanup in Kansas City</h1>
     <p class="lead">Months or years behind? I get your books current and matched to the bank for one fixed price, and I can prepare the tax returns you missed from the same numbers. In person around Kansas City, or online anywhere in the U.S.</p>
     <div class="actions">
-      <a class="btn" href="tel:+19132133503">Call (913) 213-3503</a>
+      <a class="btn" href="#ask">Get my price</a>
+      <a class="btn ghost" href="tel:+19132133503">Call (913) 213-3503</a>
       <a class="btn ghost" href="https://calendly.com/greg-novaheritagegroupllc/fit-call" target="_blank" rel="noopener">Book a free 15-minute call</a>
       <a class="text-link" href="#price">See what it costs</a>
     </div>
     <div class="facts"><span>One fixed quote before I start</span><span>No judgment</span><span>QuickBooks Online ProAdvisor, Level 2</span><span>Based in Lee's Summit, MO</span></div>
+  </div>
+</section>
+<section class="ask alt" id="ask">
+  <div class="wrap">
+    <h2>Get your catch-up price</h2>
+    <p>It takes about a minute. You'll see what it usually costs right away, and I'll write back with what I'd do. No call needed.</p>
+    <form class="leadform" id="lead" action="https://tools.novaheritagegroupllc.com/lead" method="post">
+      <fieldset>
+        <legend>What do you need help with?</legend>
+        <div class="chips">
+          <label><input type="checkbox" name="topic_books" checked><span>Books that are behind or messy</span></label>
+        </div>
+        <details class="extra more"><summary>Add something else</summary>
+        <div class="chips">
+          <label><input type="checkbox" name="topic_ten99"><span>1099s for contractors</span></label>
+          <label><input type="checkbox" name="topic_payroll"><span>Payroll</span></label>
+          <label><input type="checkbox" name="topic_calls"><span>Missed calls and quote follow-ups</span></label>
+          <label><input type="checkbox" name="topic_customers"><span>Getting more customers</span></label>
+          <label><input type="checkbox" name="topic_office"><span>All of it, front office and books</span></label>
+          <label><input type="checkbox" name="topic_other"><span>Something else (I'll ask)</span></label>
+          <details class="tax" id="lf-tax"><summary>Taxes or an IRS letter</summary><p>Personal returns start at $199 ($349 with a side business) and business returns at $850. Answering an IRS letter is $150. I take tax questions by phone, not on this form: call <a href="tel:+19132133503">(913) 213-3503</a> or <a href="https://calendly.com/greg-novaheritagegroupllc/fit-call" target="_blank" rel="noopener">pick a time</a>.</p></details>
+        </div></details>
+      </fieldset>
+      <div class="two">
+        <div class="f"><label class="lbl" for="lf-name">First name</label><input id="lf-name" name="first_name" autocomplete="given-name" maxlength="40" required></div>
+        <div class="f"><label class="lbl" for="lf-email">Email</label><input id="lf-email" name="email" type="email" autocomplete="email" maxlength="200" required></div>
+      </div>
+      <fieldset>
+        <legend>How should I answer?</legend>
+        <div class="chips">
+          <label><input type="radio" name="contact" value="email" checked><span>By email</span></label>
+          <label><input type="radio" name="contact" value="call"><span>Call me</span></label>
+        </div>
+      </fieldset>
+      <div class="f phone"><label class="lbl" for="lf-phone">Phone <span class="opt">(for the call)</span></label><input id="lf-phone" name="phone" type="tel" autocomplete="tel" maxlength="30"></div>
+      <details class="extra"><summary>Add details (optional)</summary>
+      <div class="f"><label class="lbl" for="lf-biz">Business name <span class="opt">(optional)</span></label><input id="lf-biz" name="business" autocomplete="organization" maxlength="100"></div>
+      <div class="two">
+        <div class="f"><label class="lbl" for="lf-size">People on payroll <span class="opt">(optional)</span></label><select id="lf-size" name="size"><option value="">Pick one</option><option value="solo">Just me</option><option value="1-5">1 to 5</option><option value="6-15">6 to 15</option><option value="16+">More than 15</option></select></div>
+        <div class="f"><label class="lbl" for="lf-when">When do you need it? <span class="opt">(optional)</span></label><select id="lf-when" name="when"><option value="">Pick one</option><option value="now">This week</option><option value="month">This month</option><option value="later">Just comparing</option></select></div>
+      </div></details>
+      <input class="hp" name="hp_note" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <input type="hidden" name="source" value=""><input type="hidden" name="campaign"><input type="hidden" name="page"><input type="hidden" name="check">
+      <p class="err" role="alert" hidden></p>
+      <button data-label="Get my answer">Get my answer</button>
+      <p class="fine">I read every one myself. No mailing list and no texts. <a href="/privacy/">Privacy</a></p>
+    </form>
   </div>
 </section>
 <section>
@@ -313,8 +362,10 @@
 </footer>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "556317a571d24c27a049e573a9017c99"}'></script><!-- End Cloudflare Web Analytics -->
 <div class="sticky-call">
-  <a class="btn" href="tel:+19132133503">Call</a>
-  <a class="btn ghost" href="https://calendly.com/greg-novaheritagegroupllc/fit-call" target="_blank" rel="noopener">Book a call</a>
+  <a class="btn" href="#ask">Get my price</a>
+  <a class="btn ghost" href="tel:+19132133503">Call</a>
+  <a class="btn ghost" href="https://calendly.com/greg-novaheritagegroupllc/fit-call" target="_blank" rel="noopener">Book</a>
 </div>
+<script src="/assets/lead-form.js" defer></script>
 </body>
 </html>

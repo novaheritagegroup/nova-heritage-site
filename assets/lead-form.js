@@ -5,8 +5,10 @@
   var q = new URLSearchParams(location.search);
   var from = {};
   try { from = JSON.parse(sessionStorage.getItem(KEY) || '{}'); } catch (e) {}
-  if (q.get('utm_source') || q.get('gclid')) {
-    from = { source: q.get('utm_source') || 'gads', campaign: q.get('utm_campaign') || '' };
+  // A paid Google click is always "gads", with the campaign's name, or its number when the link has no name.
+  var paid = q.get('gclid') || q.get('gbraid') || q.get('wbraid') || q.get('utm_medium') === 'cpc';
+  if (q.get('utm_source') || paid) {
+    from = { source: paid ? 'gads' : q.get('utm_source'), campaign: q.get('utm_campaign') || q.get('gad_campaignid') || '' };
     try { sessionStorage.setItem(KEY, JSON.stringify(from)); } catch (e) {}
   }
 
@@ -26,6 +28,17 @@
     function showPhone() { phone.hidden = !call(); }
     form.addEventListener('change', showPhone);
     showPhone();
+
+    // The homepage counts this itself (site.js); every other page counts it here.
+    var started = form.classList.contains('steps');
+    form.addEventListener('input', function () {
+      if (started || form.classList.contains('steps')) return;
+      started = true;
+      if (window.gtag) gtag('event', 'lead_form_start', { page_path: location.pathname });
+    });
+    // The bar at the bottom of a phone screen steps aside while the form is in view.
+    var bar = document.querySelector('.sticky-call');
+    if (bar && 'IntersectionObserver' in window) new IntersectionObserver(function (s) { bar.classList.toggle('off', s[s.length - 1].isIntersecting); }, { rootMargin: '-25% 0px -25% 0px' }).observe(form);
 
     function fail(msg, field) { err.textContent = msg; err.hidden = false; btn.disabled = false; btn.textContent = btn.dataset.label; if (field) field.focus(); else err.scrollIntoView({ block: 'nearest' }); }
 
@@ -57,7 +70,7 @@
       d.appendChild(el('p', 'I read these myself. ' + (a.contact === 'call' ? 'I\'ll call you by ' : 'You\'ll hear from me by email by ') + a.by + ' with what I\'d do, what it would cost, and whether you need me at all.'));
       if (a.lines.length) {
         var c = el('div', '', 'costs');
-        a.lines.forEach(function (l) { var p = el('p'); p.appendChild(el('strong', l.label)); p.appendChild(document.createTextNode(l.price)); c.appendChild(p); });
+        a.lines.forEach(function (l) { var p = el('p'), as = form.querySelector('[data-as="' + l.label + '"]'); p.appendChild(el('strong', as ? as.textContent : l.label)); p.appendChild(document.createTextNode(l.price)); c.appendChild(p); });
         d.appendChild(c);
       }
       var b = el('a', 'Rather talk? Pick a time', 'btn');
