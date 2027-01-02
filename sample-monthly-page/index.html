@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sample Monthly Page: Profit, Unpaid Invoices, Open Quotes | Nova Heritage Group</title>
+<meta name="description" content="A sample of the one page my bookkeeping clients get by the 5th of each month: what they made, who still owes them and which quotes never got an answer. Made-up numbers.">
+<link rel="canonical" href="https://novaheritagegroupllc.com/sample-monthly-page/">
+<link rel="icon" type="image/png" href="/assets/nova-heritage-logo-96.png">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-1VJN5Z1L94"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-1VJN5Z1L94');
+  </script>
+  <script src="/assets/track.js" defer></script>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Instrument+Serif&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#fff;--ink:#0b1f33;--soft:#4d5f70;--line:#d4dde6;--teal:#0d7377;--tint:#e3f1f1;--warn:#a8420f;--bar:#8fa2b3}
+*{box-sizing:border-box;min-width:0;margin:0}
+body{background:var(--bg);color:var(--ink);font:17px/1.5 "DM Sans",system-ui,sans-serif;overflow-x:clip}
+.wrap{width:min(1040px,100% - 36px);margin:auto}
+h1,h2,.big{font-family:"Instrument Serif",Georgia,serif;font-weight:400;line-height:1.05}
+h1{font-size:clamp(2.3rem,6.5vw,3.3rem)}h2{font-size:1.9rem;margin-bottom:6px}
+.bar{display:flex;flex-wrap:wrap;gap:10px 20px;align-items:center;justify-content:space-between;padding:12px 0}.bar a{display:inline-flex;align-items:center;gap:10px;min-height:44px;color:#0b1f33;font-weight:700;font-size:.92rem;text-decoration:none}.bar em{font-style:normal;color:#0d7377}.bar img{border-radius:8px}.bar .link,footer a{color:#0d7377;font-weight:600;text-decoration:underline}
+.cta{background:#0b1f33;color:#fff;border:0;padding:44px 0}.cta p{max-width:36em;color:#c5d5e2;margin:8px 0 20px}.cta a{display:inline-flex;align-items:center;min-height:52px;padding:10px 24px;border-radius:9px;background:#fff;color:#0b1f33;font-weight:600;text-decoration:none}
+header{background:#0b1f33;color:#fff;padding:22px 0 30px}
+header p{color:#c5d5e2;margin-top:8px}
+.made{font-size:.94rem;color:#9fddd9;margin:0 0 20px}
+.pick{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:24px}
+button{font:600 16px "DM Sans",system-ui,sans-serif;min-height:44px;padding:8px 16px;border-radius:9px;border:1.5px solid #6d8397;background:none;color:#fff;cursor:pointer}
+button[aria-pressed=true]{background:#fff;color:#0b1f33;border-color:#fff}
+:focus-visible{outline:3px solid #2aa7a5;outline-offset:2px}
+section{padding:30px 0;border-bottom:1px solid var(--line)}
+.sub{color:var(--soft);margin-bottom:16px}
+.top{display:grid;gap:26px}
+.big{font-size:3.2rem}
+.bars div{display:grid;grid-template-columns:5.2em 1fr 5em;gap:12px;align-items:center;padding:7px 0}
+.bars i{display:block;height:20px;border-radius:5px;background:var(--bar)}.bars .k i{background:var(--teal)}
+.bars b{text-align:right}
+.owe{display:grid;gap:0}
+ul,ol{list-style:none;padding:0}
+.rows li{display:grid;grid-template-columns:1fr auto;gap:0 16px;padding:12px 0;border-top:1px solid var(--line)}
+.rows b:nth-child(2){text-align:right}.rows span{color:var(--soft);font-size:.96rem}.rows span:last-child{text-align:right}
+.rows .old{color:var(--warn);font-weight:600}
+.first{background:var(--tint);border:0}
+.first ol{counter-reset:n;display:grid;gap:14px;margin-top:14px}
+.first li{counter-increment:n;display:grid;grid-template-columns:34px 1fr}
+.first li::before{content:counter(n);font:400 1.8rem/1 "Instrument Serif",Georgia,serif;color:var(--teal)}
+footer{padding:22px 0 40px;color:var(--soft);font-size:.92rem}
+@media(min-width:800px){.top{grid-template-columns:1fr 1.25fr;gap:60px;align-items:center}.owe{grid-template-columns:1fr 1fr;gap:60px}.owe section{border:0}.first ol{grid-template-columns:repeat(3,1fr);gap:34px}}
+</style></head><body>
+<div class="wrap bar"><a href="/"><img src="/assets/nova-heritage-logo-96.png" alt="" width="40" height="40"><span>NOVA <em>HERITAGE</em> GROUP</span></a><a class="link" href="/pricing/">See every plan and price</a></div>
+<header><div class="wrap">
+<p class="made">Sample. The businesses and every number are made up.</p>
+<div class="pick" role="group" aria-label="Pick a sample business" id="pick"></div>
+<h1 id="name"></h1><p>December 2026. Books closed Monday, January 4, 2027.</p>
+</div></header>
+<main>
+<section><div class="wrap top"><div><h2>What you made</h2><p class="big" id="kept"></p><p class="sub" id="vs"></p></div><div class="bars" id="bars"></div></div></section>
+<div class="wrap owe" style="border-bottom:1px solid var(--line)">
+<section><h2>Who still owes you</h2><p class="sub" id="owedsum"></p><ul class="rows" id="owed"></ul></section>
+<section><h2>Quotes with no answer</h2><p class="sub" id="quotesum"></p><ul class="rows" id="quotes"></ul></section>
+</div>
+<section class="first"><div class="wrap"><h2>What I'd do first</h2><ol id="first"></ol></div></section>
+<section class="cta"><div class="wrap"><h2>Want this page for your business?</h2><p>It comes with every books plan, from $149 a month. Quotes show up when they're in QuickBooks or you send me your list. Following up on them for you is a separate monthly service.</p><a href="/#ask">Tell me what you need</a></div></section>
+</main>
+<footer><div class="wrap"><p>Prepared by Nova Heritage Group LLC from the owner's books and quote list. Not audited, reviewed or compiled, and no assurance is given. A quote isn't money owed until the customer says yes. Nova Heritage Group LLC is not a CPA firm.</p><p><a href="/">Home</a> · <a href="/privacy/">Privacy Policy</a> · <a href="/terms/">Terms of Service</a></p></div></footer>
+<script>{
+const B=[
+{t:"Design studio",n:"Sample Design Studio",i:24600,c:15150,l:8100,
+ o:[["Yoga studio","Invoice 311",3200,"2026-11-20"],["Dental office","Invoice 318",1850,"2026-12-18"],["Real estate agent","Invoice 322",2400,"2027-01-02"]],
+ q:[["Coffee roaster","New logo and labels",6500,"2026-12-09"],["Law office","Website pages",4200,"2026-12-17"],["Bakery","Photo day",900,"2026-11-24"]],
+ f:["Call the yoga studio. Its invoice is the oldest and the largest.","Ask the coffee roaster about the $6,500 quote, your biggest one still open.","Ask the bakery for a yes or a no. That quote has been out since November."]},
+{t:"Cleaning company",n:"Sample Cleaning Company",i:38200,c:30900,l:8450,
+ o:[["Office park","Invoice 2044",4100,"2026-12-01"],["Move-out, Oak St.","Invoice 2061",420,"2026-12-12"],["Church hall","Invoice 2070",680,"2026-12-30"]],
+ q:[["Medical office","Nightly cleaning, per month",3600,"2026-12-11"],["Warehouse","Floor scrub and wax",2750,"2026-12-15"],["Home on Elm","Deep clean",390,"2026-12-21"]],
+ f:["Call the office park. One late invoice is most of what you're owed.","Follow up with the medical office. It would be $3,600 every month, not once.","Look at costs with me. You kept less than in November."]},
+{t:"Online shop",n:"Sample Candle Shop",i:31750,c:24300,l:5200,
+ o:[["Gift store, wholesale","Invoice 88",1260,"2026-12-10"],["Hotel, wholesale","Invoice 91",2140,"2026-12-28"]],
+ q:[["Wedding planner","180 favors",1530,"2026-12-14"],["Boutique","Opening order",980,"2026-12-19"]],
+ f:["Email the gift store, then hold its next order until this one is paid.","Ask the wedding planner for a date. Favors need time to pour and pack.","Set aside December's sales tax before you buy more wax."]}];
+const $=i=>document.getElementById(i),m=n=>"$"+n.toLocaleString("en-US"),d=s=>Math.round((Date.UTC(2027,0,4)-Date.parse(s))/864e5),sum=a=>a.reduce((x,r)=>x+r[2],0),by=(a,b)=>d(b[3])-d(a[3]);
+const row=w=>r=>`<li><b>${r[0]}</b><b>${m(r[2])}</b><span>${r[1]}</span><span class="${d(r[3])>30?"old":""}">${w(d(r[3]))}</span></li>`;
+const show=k=>{const b=B[k],p=b.i-b.c,g=p-b.l;
+[...$("pick").children].forEach((e,j)=>e.setAttribute("aria-pressed",j==k));
+$("name").textContent=b.n;$("kept").textContent=m(p);
+$("vs").textContent=`kept in December, ${m(Math.abs(g))} ${g<0?"less":"more"} than in November`;
+$("bars").innerHTML=[["Money in",b.i],["Costs",b.c],["You kept",p]].map((r,j)=>`<div class="${j==2?"k":""}"><span>${r[0]}</span><i style="width:${r[1]/b.i*100}%"></i><b>${m(r[1])}</b></div>`).join("");
+$("owedsum").textContent=`${m(sum(b.o))} past due, on ${b.o.length} invoices`;$("owed").innerHTML=[...b.o].sort(by).map(row(x=>`${x} day${x==1?"":"s"} late`)).join("");
+$("quotesum").textContent=`${m(sum(b.q))} waiting on a yes or no`;$("quotes").innerHTML=[...b.q].sort(by).map(row(x=>`sent ${x} days ago`)).join("");
+$("first").innerHTML=b.f.map(x=>`<li><span>${x}</span></li>`).join("")};
+$("pick").innerHTML=B.map(b=>`<button type="button">${b.t}</button>`).join("");
+[...$("pick").children].forEach((e,j)=>e.onclick=()=>show(j));show(0)}
+</script><!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "556317a571d24c27a049e573a9017c99"}'></script><!-- End Cloudflare Web Analytics -->
+</body></html>
