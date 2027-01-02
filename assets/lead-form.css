@@ -39,3 +39,11 @@
 .contact .talk a { color: #9fddd9; font-weight: 600; }
 @media (max-width: 560px) { .leadform { padding: 20px 16px; } .leadform .two { grid-template-columns: 1fr; } }
 .leadform .done:focus { outline: none; }
+.leadform .extra { margin-bottom: 18px; }
+.leadform .extra > summary { cursor: pointer; color: var(--teal); font-weight: 600; min-height: 44px; display: flex; align-items: center; }
+.leadform .extra[open] > summary { margin-bottom: 6px; }
+.leadform .more { margin: 2px 0 0; }
+/* On a service page */
+.ask, #step1 { scroll-margin-top: 84px; }
+.ask .leadform { max-width: none; margin-top: 18px; border: 1px solid var(--line); box-shadow: none; }
+.sticky-call.off { display: none; }
